@@ -1,7 +1,7 @@
 
 # 👋 Hi, I'm Alfiya A
 
-**Full Stack Web Developer** | Specializing in Python Django & MERN Stack  
+**Full Stack Web Developer** | Specializing in Python Django & MERN Stack  | FastAPI
 📍 Kozhikode, Kerala · 📧 alfiyazon@gmail.com · 📞 +91 8129788436  
 [LinkedIn](https://www.linkedin.com/in/alfiya-a-bbbb7697/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3Bm6o3OjN1QdSw2bT0fd5MXg%3D%3D) · [GitHub](https://github.com/alfi285) · [Portfolio](https://client-portfolio-sigma-liard.vercel.app)
 
@@ -11,17 +11,12 @@
 ---
 
 ## 🔭 I’m currently working on
-Building and enhancing real-time web applications using **Python Django** and the **MERN Stack** (MongoDB, Express.js, React.js, Node.js).
+Real-time and scalable web applications using Django, FastAPI, and the MERN Stack.
 
+🏢 Branstrek Coders — Python Django Developer
+🏏 CricAnalyst — Python Backend Developer (FastAPI, Sep–Nov)
 ---
 
-## 🌱 I’m currently learning
-- Advanced backend concepts with Django REST Framework
-- Payment gateway integrations
-- AWS deployment and services
-
-
----
 
 ## 💼 Featured Projects
 
